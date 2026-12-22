@@ -15,5 +15,6 @@ Iremos corrigir!
 
 > Canal Telegram: https://t.me/+UOuWR4BSQfhhYzEx
 
-Projeto gratuito e colaborativo, venda proibida 🇧🇷
-Para doações, chave PIX no Telegram e no canal Apoie!!! 
+> Projeto gratuito e colaborativo, venda proibida 🇧🇷
+
+> Para doações: chave PIX no Telegram e no canal Apoie!!! 
