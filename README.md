@@ -12,6 +12,7 @@ Reportem as falhas, no nosso grupo.
 Iremos corrigir!
 
 > Grupo Telegram: https://t.me/+sDxJavevC000MGQx
+
 > Canal Telegram: https://t.me/+UOuWR4BSQfhhYzEx
 
 Projeto gratuito e colaborativo, venda proibida 🇧🇷
