@@ -17,10 +17,10 @@ Playlist M3U:
 **Reportem as falhas, no nosso grupo.
 Iremos corrigir!**
 
-|  Nosso Telegram |
+|  Nosso Telegram | Acessar |
 |---|---|
-| Grupo | [Abrir](https://t.me/+sDxJavevC000MGQx) |
-| Canal | [Abrir](https://t.me/+UOuWR4BSQfhhYzEx) |
+| Grupo | [Abir](https://t.me/+sDxJavevC000MGQx) |
+| Canal | [Abrir]([https://abre.ai/winm3uiptv](https://t.me/+UOuWR4BSQfhhYzEx)) |
 
 **Projeto gratuito e colaborativo, venda proibida 🇧🇷**
 
