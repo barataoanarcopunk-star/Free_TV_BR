@@ -20,7 +20,7 @@ Iremos corrigir!**
 |  Nosso Telegram | Acessar |
 |---|---|
 | Grupo | [Abir](https://t.me/+sDxJavevC000MGQx) |
-| Canal | [Abrir]([https://abre.ai/winm3uiptv](https://t.me/+UOuWR4BSQfhhYzEx)) |
+| Canal | [Abrir](https://t.me/+UOuWR4BSQfhhYzEx) |
 
 **Projeto gratuito e colaborativo, venda proibida 🇧🇷**
 
