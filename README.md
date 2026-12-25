@@ -24,6 +24,6 @@ Iremos corrigir!**
 
 **Projeto gratuito e colaborativo, venda proibida 🇧🇷**
 
-| **Para doações: chave PIX no Telegram e no canal Apoie!** |
+> **Para doações: chave PIX no Telegram e no canal Apoie!**
 
 **Todos os conteúdos são de terceiros, encontrados abertamente na internet, apenas organizamos em uma grade pronta para usar. Não hospedamos qualquer tipo de conteúdo encontrado na grade.**
