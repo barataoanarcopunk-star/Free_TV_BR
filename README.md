@@ -10,7 +10,7 @@ Playlist M3U:
 
 | Dispositivo | Baixar |
 |---|---|
-| Android — M3U IPTV Player | [Download APK](https://abre.ai/m3uplayer) |
+| Android - M3U IPTV Player | [Download APK](https://abre.ai/m3uplayer) |
 | Windows - M3U IPTV Player | [Download MS-Store](https://abre.ai/winm3uiptv) |
 | TV Box - Smarters Pro | [Download APK](https://www.mediafire.com/file/4j3fkiyxbmzqlsc/IPTV_Smarters_Pro_v4.0.3_.apk/file) |
 
