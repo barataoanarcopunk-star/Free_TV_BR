@@ -3,9 +3,9 @@
 Free TV Brasil
 
 Playlist M3U:
-
-> https://abre.ai/frk26
-
+```
+https://abre.ai/frk26
+``` 
 ##  Players recomendados
 
 | Dispositivo | Baixar |
