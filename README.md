@@ -19,7 +19,7 @@ Iremos corrigir!**
 
 |  Nosso Telegram | Acessar |
 |---|---|
-| Grupo | [Abir](https://t.me/+sDxJavevC000MGQx) |
+| Grupo | [Abrir](https://t.me/+sDxJavevC000MGQx) |
 | Canal | [Abrir](https://t.me/+UOuWR4BSQfhhYzEx) |
 
 **Projeto gratuito e colaborativo, venda proibida 🇧🇷**
