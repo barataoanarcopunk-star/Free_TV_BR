@@ -1,4 +1,4 @@
 #EXTM3U8
 
-#EXTINF:FreeBR
+#EXTINF:-1 tvg-id="freetvbr" tvg-name="Free TV BR" tvg-logo="https://www.pngitem.com/pimgs/m/433-4333176_logo-used-from-july-2015-to-december-free.png" group-title="FreeTV",Free TV BR
 https://abre.ai/frk26
